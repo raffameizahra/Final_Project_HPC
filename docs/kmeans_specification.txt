@@ -1,0 +1,44 @@
+
+PROJECT: Customer Segmentation using K-Means OpenMP
+
+INPUT:
+- File: customer_rfm_scaled.csv
+- Number of customers: 4338
+- Features: Recency, Frequency, Monetary
+
+ALGORITHM:
+- K-Means clustering
+- Number of clusters (K): 4
+- Maximum iterations: 300
+- Random seed: 42
+- Convergence tolerance: 0.0001
+- Distance: Euclidean
+
+IMPLEMENTATIONS:
+1. Sequential K-Means
+2. Parallel K-Means using OpenMP
+
+OPENMP CONFIGURATION:
+- 1 thread
+- 2 threads
+- 4 threads
+- 8 threads
+
+PERFORMANCE METRICS:
+- Execution time
+- Speedup
+- Parallel efficiency
+- CPU utilization
+- Parallel overhead
+
+VALIDATION:
+- Compare centroid values
+- Compare cluster assignments
+- Adjusted Rand Index (ARI)
+- Numerical tolerance
+
+OUTPUT:
+- Customer cluster assignments
+- Final centroids
+- Number of iterations
+- Execution time
